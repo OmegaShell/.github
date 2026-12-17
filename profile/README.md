@@ -1,6 +1,6 @@
 <p align="center"><a href="https://rpcnode.ir"><img src="assets/omega.svg" width="112" alt="OmegaShell"/></a></p>
 <h1 align="center">Ω — OmegaShell</h1>
-<p align="center">Self-hosted AI &amp; Blockchain Platform<br/><a href="https://rpcnode.ir">rpcnode.ir</a> · <a href="https://github.com/OmegaShell/OmegaShell">Distribution</a></p>
+<p align="center">Self-hosted AI &amp; Blockchain Platform<br/><a href="https://rpcnode.ir">rpcnode.ir</a> · <a href="https://github.com/OmegaShell/OmegaShell">Source &amp; installer</a></p>
 
 ## Products
 
@@ -12,17 +12,25 @@
 <tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaIota"><img src="assets/omega-iota.svg" width="80" alt="Ω.Ι"/><br/><b>Ω.Ι — Iota</b></a><br/><sub>Identity & Authentication</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaMu"><img src="assets/omega-mu.svg" width="80" alt="Ω.Μ"/><br/><b>Ω.Μ — Mu</b></a><br/><sub>Messenger</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaDelta"><img src="assets/omega-delta.svg" width="80" alt="Ω.Δ"/><br/><b>Ω.Δ — Delta</b></a><br/><sub>Storage & Blockchain Proofs</sub></td></tr>
 </table>
 
-## Platform & distribution
+## Platform
 
-| Repository / area | Scope |
-|---|---|
-| [OmegaShell](https://github.com/OmegaShell/OmegaShell) | Installer, orchestration, shared services, Commander and operations |
-| Commercial services | Profiling, authentication, authorization, metering, billing, accounting, payments, subscriptions and user management — planned integration |
-| [OmegaRnD](https://github.com/OmegaShell/OmegaRnD) | Registry, experiments, MVPs, scenarios and benchmarks. Powered by [VibeCraft](https://github.com/Hoopaad/VibeCraft), its visualization engine for architecture, ancestry, runtime and releases. (R&D repository requires access.) |
-| [rpcnode.ir](https://github.com/OmegaShell/rpcnode.ir) | Publication and infrastructure landing-page reference |
+**01 — Distribution · GitHub source**  
+[OmegaShell](https://github.com/OmegaShell/OmegaShell) — Installer, orchestration, Commander and shared platform services.  
+*Stage: integration and installation under development.*
 
-The repositories contain products, source references and R&D baselines at different stages of development. A repository's presence does not imply production readiness.
+**02 — Commercial services · Platform layer**  
+Profiling, identity and access, metering, billing, accounting, payments, subscriptions and user management.  
+*Stage: planned integration.*
 
-## Research & development
+**03 — Research & development · R&D**  
+[OmegaRnD](https://github.com/OmegaShell/OmegaRnD) — Registry, experiments, MVPs, scenarios and benchmarks (access required).  
+[VibeCraft](https://github.com/Hoopaad/VibeCraft) — Architecture, source ancestry, runtime and release visualization.  
+*Stage: active research and prototyping.*
 
-Upstream provenance, licensing, independent testing, reproducible installation and versioned releases are tracked separately from product definitions. The public gateway and the separate landing-page project are not competing domain owners.
+**04 — Publication · Website**  
+[rpcnode.ir](https://rpcnode.ir) — Public gateway to OmegaShell. [Website reference repository](https://github.com/OmegaShell/rpcnode.ir).  
+*Stage: public gateway; product integration ongoing.*
+
+---
+
+Product repositories and upstream source references are at different stages of development. Source collection, testing and release acceptance are tracked separately.
