@@ -18,8 +18,7 @@
 |---|---|
 | [OmegaShell](https://github.com/OmegaShell/OmegaShell) | Installer, orchestration, shared services, Commander and operations |
 | Commercial services | Profiling, authentication, authorization, metering, billing, accounting, payments, subscriptions and user management — planned integration |
-| [OmegaRnD](https://github.com/OmegaShell/OmegaRnD) | Registry, experiments, MVPs, scenarios and benchmarks (access required) |
-| [VibeCraft](https://github.com/Hoopaad/VibeCraft) | Architecture, ancestry, runtime and release visualization |
+| [OmegaRnD](https://github.com/OmegaShell/OmegaRnD) | Registry, experiments, MVPs, scenarios and benchmarks. Powered by [VibeCraft](https://github.com/Hoopaad/VibeCraft), its visualization engine for architecture, ancestry, runtime and releases. (R&D repository requires access.) |
 | [rpcnode.ir](https://github.com/OmegaShell/rpcnode.ir) | Publication and infrastructure landing-page reference |
 
 The repositories contain products, source references and R&D baselines at different stages of development. A repository's presence does not imply production readiness.
