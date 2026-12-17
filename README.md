@@ -1,0 +1,2 @@
+# .github
+OmegaShell organization profile
