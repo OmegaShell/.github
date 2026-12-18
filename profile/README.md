@@ -25,6 +25,8 @@ flowchart TD
     A --> R["Ω — Multi-Blockchain RPC"]
     M --> R
     R --> P["Public Blockchain Networks"]
+    classDef omega fill:#d90c05,stroke:#d90c05,color:#ffffff;
+    class A,M,R omega;
 ```
 
 Omega Agent is the intelligent service interface for humans and applications. External AI agents access blockchain services through MCP. Both paths use the shared multi-blockchain RPC foundation. This is the target architecture; network coverage and product integrations require validation.
