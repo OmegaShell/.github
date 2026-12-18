@@ -44,6 +44,8 @@ Omega AI provides the intelligent interaction layer, while nine specialized prod
 <tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaIota"><img src="assets/omega-iota.svg" width="80" alt="Ω.Ι"/><br/><b>Ω.Ι — Iota</b></a><br/><sub>Identity & Authentication</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaMu"><img src="assets/omega-mu.svg" width="80" alt="Ω.Μ"/><br/><b>Ω.Μ — Mu</b></a><br/><sub>Messenger</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaDelta"><img src="assets/omega-delta.svg" width="80" alt="Ω.Δ"/><br/><b>Ω.Δ — Delta</b></a><br/><sub>Storage & Blockchain Proofs</sub></td></tr>
 </table>
 
+<p align="center"><a href="https://github.com/OmegaShell/OmegaLab"><img src="assets/omega-lab.svg" width="80" alt="Ω.L"/><br/><b>Ω.L — Omega Lab</b></a><br/>Research &amp; prototyping</p>
+
 ## Platform
 
 ### 01 — Distribution & Orchestration
@@ -58,11 +60,11 @@ A shared service layer designed to support user management, authentication, acce
 
 *Stage: planned integration.*
 
-### 03 — Research & Development
+### 03 — Omega Lab
 
 An independent environment for evaluating open-source technologies, developing prototypes, testing architectures and managing software provenance.
 
-- [OmegaRnD](https://github.com/OmegaShell/OmegaRnD) — Research, experiments and MVPs (access required).
+- [Omega Lab](https://github.com/OmegaShell/OmegaLab) — Research, experiments and MVPs (access required).
 - [VibeCraft](https://github.com/Hoopaad/VibeCraft) — Architecture, infrastructure and software visualization.
 
 *Stage: active research and prototyping.*
