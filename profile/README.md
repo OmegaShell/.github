@@ -44,7 +44,7 @@ Omega AI provides the intelligent interaction layer, while nine specialized prod
 <tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaIota"><img src="assets/omega-iota.svg" width="80" alt="Ω.Ι"/><br/><b>Ω.Ι — Iota</b></a><br/><sub>Identity & Authentication</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaMu"><img src="assets/omega-mu.svg" width="80" alt="Ω.Μ"/><br/><b>Ω.Μ — Mu</b></a><br/><sub>Messenger</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaDelta"><img src="assets/omega-delta.svg" width="80" alt="Ω.Δ"/><br/><b>Ω.Δ — Delta</b></a><br/><sub>Storage & Blockchain Proofs</sub></td></tr>
 </table>
 
-<p align="center"><a href="https://github.com/OmegaShell/OmegaLab"><img src="assets/omega-lab.svg" width="80" alt="Ω.L"/><br/><b>Ω.L — Omega Lab</b></a><br/>Research &amp; prototyping</p>
+<p align="center"><a href="https://omegashell.omegadn.ir/lab/"><img src="assets/omega-lab.svg" width="80" alt="Ω.L"/><br/><b>Ω.L — Omega Lab</b></a><br/>Research &amp; prototyping · <a href="https://github.com/OmegaShell/OmegaLab">Private repository</a></p>
 
 ## Platform
 
