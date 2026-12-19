@@ -65,7 +65,7 @@ A shared service layer designed to support user management, authentication, acce
 An independent environment for evaluating open-source technologies, developing prototypes, testing architectures and managing software provenance.
 
 - [Omega Lab](https://github.com/OmegaShell/OmegaLab) — Research, experiments and MVPs (access required).
-- [VibeCraft](https://github.com/Hoopaad/VibeCraft) — Architecture, infrastructure and software visualization.
+- [VibeCraft](https://github.com/VibeCraft-World/VibeCraft) — Independent open-source collaborator for architecture, infrastructure and software visualization.
 
 *Stage: active research and prototyping.*
 
