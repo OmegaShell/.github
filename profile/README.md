@@ -20,6 +20,8 @@ Technical maturity describes the highest verified delivery mode, not percentage 
 
 ## Product maturity snapshot — 2026-12-21
 
+<p align="center"><img src="assets/product-maturity.svg" width="540" alt="Omega AI: Service 4/6; OmegaPi: Plugin 5/6; OmegaXi: Application 3/6; OmegaPsi: Plugin 5/6; OmegaTheta: Development 2/6; OmegaTau: Application 3/6; OmegaPhi: Application 3/6; OmegaIota: Development 2/6; OmegaMu: Development 2/6; OmegaDelta: Service 4/6; OmegaShell: Application 3/6; OmegaLab: Application 3/6"/></p>
+
 | Product | Stage | Progress | Current focus |
 |---|---|---|---|
 | <img src="assets/omega-ai.svg" width="24"/> [Omega](https://github.com/OmegaShell/Omega) — AI Agent & MCP | **Service · 4/6** | <img src="assets/maturity-4.svg" width="156" alt="Service — 4/6"/> | AI service with integrated product tools |
