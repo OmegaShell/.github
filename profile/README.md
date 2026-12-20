@@ -45,29 +45,40 @@ Omega AI provides the intelligent interaction layer, while nine specialized prod
 </table>
 
 
-<!-- omega-readiness-v1 -->
-## Product readiness — 2026-12-21
+<!-- omega-maturity-v2 -->
+## Six-stage product maturity
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
-
-| Product | Stage | Readiness |
+| Stage | Name | Evidence required |
 |---|---|---|
-| <img src="assets/omega-ai.svg" width="24"/> [Omega](https://github.com/OmegaShell/Omega) — AI Agent & MCP | Runtime evaluation | ■■■□□ **3/5** |
-| <img src="assets/omega-pi.svg" width="24"/> [OmegaPi](https://github.com/OmegaShell/OmegaPi) — Multi-chain RPC | Running R&D infrastructure | ■■■□□ **3/5** |
-| <img src="assets/omega-xi.svg" width="24"/> [OmegaXi](https://github.com/OmegaShell/OmegaXi) — Explorer | Prototype and source evaluation | ■■■□□ **3/5** |
-| <img src="assets/omega-psi.svg" width="24"/> [OmegaPsi](https://github.com/OmegaShell/OmegaPsi) — Analytics | Running analytics prototype | ■■■□□ **3/5** |
-| <img src="assets/omega-theta.svg" width="24"/> [OmegaTheta](https://github.com/OmegaShell/OmegaTheta) — Wallet | Selected wallet distribution | ■■□□□ **2/5** |
-| <img src="assets/omega-tau.svg" width="24"/> [OmegaTau](https://github.com/OmegaShell/OmegaTau) — Tokenization | Frontend prototype | ■■■□□ **3/5** |
-| <img src="assets/omega-phi.svg" width="24"/> [OmegaPhi](https://github.com/OmegaShell/OmegaPhi) — Finance & Billing | Financial proof of concept | ■■■□□ **3/5** |
-| <img src="assets/omega-iota.svg" width="24"/> [OmegaIota](https://github.com/OmegaShell/OmegaIota) — Identity Profile | Selected identity architecture | ■■□□□ **2/5** |
-| <img src="assets/omega-mu.svg" width="24"/> [OmegaMu](https://github.com/OmegaShell/OmegaMu) — Messenger | Selected CID source | ■■□□□ **2/5** |
-| <img src="assets/omega-delta.svg" width="24"/> [OmegaDelta](https://github.com/OmegaShell/OmegaDelta) — IPFS & Storage | Running IPFS foundation | ■■■□□ **3/5** |
-| <img src="assets/omega.svg" width="24"/> [OmegaShell](https://github.com/OmegaShell/OmegaShell) — Distribution & Unified Dashboard | Existing gateway; new dashboard prototype | ■■■□□ **3/5** |
-| <img src="assets/omega-lab.svg" width="24"/> [OmegaLab](https://github.com/OmegaShell/OmegaLab) — Independent R&D Management | Running research environment | ■■■□□ **3/5** |
+| <img src="assets/maturity-1.svg" width="156" alt="Research — 1/6"/> | **1. Research** | Product scope, source discovery and technology evaluation. |
+| <img src="assets/maturity-2.svg" width="156" alt="Development — 2/6"/> | **2. Development** | Selected engine, customization and implementation. |
+| <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | **3. Application** | Runnable independent application or testable prototype. |
+| <img src="assets/maturity-4.svg" width="156" alt="Service — 4/6"/> | **4. Service** | Working service functions exposed through API/RPC. |
+| <img src="assets/maturity-5.svg" width="156" alt="Plugin — 5/6"/> | **5. Plugin** | Verified integration as a plugin in another application or platform. |
+| <img src="assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> | **6. MCP** | Real service functions discoverable and callable through MCP by AI agents, with actual execution verified. |
 
-**Release model:** [rpcnode.ir](https://rpcnode.ir) is the R&D publication and testing domain. The product owner independently accepts and deploys commercial releases to the production environment. R&D readiness is not commercial acceptance.
+Technical maturity describes the highest verified delivery mode, not percentage of work, commercial acceptance or a delivery forecast. Existing or partial higher-level capabilities do not imply verified integration. R&D releases on rpcnode.ir do not require commercial acceptance. Commercial launch is a separate product-owner decision and is not inferred from the maturity bar.
 
-<!-- end omega-readiness-v1 -->
+## Product maturity snapshot — 2026-12-21
+
+| Product | Stage | Progress | Current focus |
+|---|---|---|---|
+| <img src="assets/omega-ai.svg" width="24"/> [Omega](https://github.com/OmegaShell/Omega) — AI Agent & MCP | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Runtime selection and integration |
+| <img src="assets/omega-pi.svg" width="24"/> [OmegaPi](https://github.com/OmegaShell/OmegaPi) — Multi-chain RPC | **Service · 4/6** | <img src="assets/maturity-4.svg" width="156" alt="Service — 4/6"/> | RPC service running |
+| <img src="assets/omega-xi.svg" width="24"/> [OmegaXi](https://github.com/OmegaShell/OmegaXi) — Explorer | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Explorer prototype |
+| <img src="assets/omega-psi.svg" width="24"/> [OmegaPsi](https://github.com/OmegaShell/OmegaPsi) — Analytics | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Analytics prototype with running API |
+| <img src="assets/omega-theta.svg" width="24"/> [OmegaTheta](https://github.com/OmegaShell/OmegaTheta) — Wallet | **Development · 2/6** | <img src="assets/maturity-2.svg" width="156" alt="Development — 2/6"/> | CID Wallet integration |
+| <img src="assets/omega-tau.svg" width="24"/> [OmegaTau](https://github.com/OmegaShell/OmegaTau) — Tokenization | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | WeSee application prototype |
+| <img src="assets/omega-phi.svg" width="24"/> [OmegaPhi](https://github.com/OmegaShell/OmegaPhi) — Finance & Billing | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Financial application prototype |
+| <img src="assets/omega-iota.svg" width="24"/> [OmegaIota](https://github.com/OmegaShell/OmegaIota) — Identity Profile | **Development · 2/6** | <img src="assets/maturity-2.svg" width="156" alt="Development — 2/6"/> | Identity engine integration |
+| <img src="assets/omega-mu.svg" width="24"/> [OmegaMu](https://github.com/OmegaShell/OmegaMu) — Messenger | **Development · 2/6** | <img src="assets/maturity-2.svg" width="156" alt="Development — 2/6"/> | CID integration |
+| <img src="assets/omega-delta.svg" width="24"/> [OmegaDelta](https://github.com/OmegaShell/OmegaDelta) — IPFS & Storage | **Service · 4/6** | <img src="assets/maturity-4.svg" width="156" alt="Service — 4/6"/> | Internal storage API running |
+| <img src="assets/omega.svg" width="24"/> [OmegaShell](https://github.com/OmegaShell/OmegaShell) — Distribution & Unified Dashboard | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Unified dashboard application |
+| <img src="assets/omega-lab.svg" width="24"/> [OmegaLab](https://github.com/OmegaShell/OmegaLab) — Independent R&D Management | **Application · 3/6** | <img src="assets/maturity-3.svg" width="156" alt="Application — 3/6"/> | Independent research application |
+
+**Commercial launch:** separate acceptance; no commercial readiness is certified by this review. [rpcnode.ir](https://rpcnode.ir) is the independent R&D publication and testing domain.
+
+<!-- end omega-maturity-v2 -->
 
 ## Platform
 
