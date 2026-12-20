@@ -40,11 +40,34 @@ Omega AI provides the intelligent interaction layer, while nine specialized prod
 
 <table align="center">
 <tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPi"><img src="assets/omega-pi.svg" width="80" alt="Ω.Π"/><br/><b>Ω.Π — Pi</b></a><br/><sub>Multi-chain RPC</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaXi"><img src="assets/omega-xi.svg" width="80" alt="Ω.Ξ"/><br/><b>Ω.Ξ — Xi</b></a><br/><sub>Explorer</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPsi"><img src="assets/omega-psi.svg" width="80" alt="Ω.Ψ"/><br/><b>Ω.Ψ — Psi</b></a><br/><sub>Analytics</sub></td></tr>
-<tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaTheta"><img src="assets/omega-theta.svg" width="80" alt="Ω.Θ"/><br/><b>Ω.Θ — Theta</b></a><br/><sub>Wallets</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaTau"><img src="assets/omega-tau.svg" width="80" alt="Ω.Τ"/><br/><b>Ω.Τ — Tau</b></a><br/><sub>Tokenization & Transactions</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPhi"><img src="assets/omega-phi.svg" width="80" alt="Ω.Φ"/><br/><b>Ω.Φ — Phi</b></a><br/><sub>Payments & Accounting</sub></td></tr>
-<tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaIota"><img src="assets/omega-iota.svg" width="80" alt="Ω.Ι"/><br/><b>Ω.Ι — Iota</b></a><br/><sub>Identity & Authentication</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaMu"><img src="assets/omega-mu.svg" width="80" alt="Ω.Μ"/><br/><b>Ω.Μ — Mu</b></a><br/><sub>Messenger</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaDelta"><img src="assets/omega-delta.svg" width="80" alt="Ω.Δ"/><br/><b>Ω.Δ — Delta</b></a><br/><sub>Storage & Blockchain Proofs</sub></td></tr>
+<tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaTheta"><img src="assets/omega-theta.svg" width="80" alt="Ω.Θ"/><br/><b>Ω.Θ — Theta</b></a><br/><sub>Wallets</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaTau"><img src="assets/omega-tau.svg" width="80" alt="Ω.Τ"/><br/><b>Ω.Τ — Tau</b></a><br/><sub>Tokenization & Transactions</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPhi"><img src="assets/omega-phi.svg" width="80" alt="Ω.Φ"/><br/><b>Ω.Φ — Phi</b></a><br/><sub>Finance & Billing</sub></td></tr>
+<tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaIota"><img src="assets/omega-iota.svg" width="80" alt="Ω.Ι"/><br/><b>Ω.Ι — Iota</b></a><br/><sub>Identity Profile</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaMu"><img src="assets/omega-mu.svg" width="80" alt="Ω.Μ"/><br/><b>Ω.Μ — Mu</b></a><br/><sub>Messenger</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaDelta"><img src="assets/omega-delta.svg" width="80" alt="Ω.Δ"/><br/><b>Ω.Δ — Delta</b></a><br/><sub>Storage & Blockchain Proofs</sub></td></tr>
 </table>
 
-<p align="center"><a href="https://omegashell.omegadn.ir/lab/"><img src="assets/omega-lab.svg" width="80" alt="Ω.L"/><br/><b>Ω.L — Omega Lab</b></a><br/>Research &amp; prototyping · <a href="https://github.com/OmegaShell/OmegaLab">Private repository</a></p>
+
+<!-- omega-readiness-v1 -->
+## Product readiness — 2026-12-21
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+| Product | Stage | Readiness |
+|---|---|---|
+| <img src="assets/omega-ai.svg" width="24"/> [Omega](https://github.com/OmegaShell/Omega) — AI Agent & MCP | Runtime evaluation | ■■■□□ **3/5** |
+| <img src="assets/omega-pi.svg" width="24"/> [OmegaPi](https://github.com/OmegaShell/OmegaPi) — Multi-chain RPC | Running R&D infrastructure | ■■■□□ **3/5** |
+| <img src="assets/omega-xi.svg" width="24"/> [OmegaXi](https://github.com/OmegaShell/OmegaXi) — Explorer | Prototype and source evaluation | ■■■□□ **3/5** |
+| <img src="assets/omega-psi.svg" width="24"/> [OmegaPsi](https://github.com/OmegaShell/OmegaPsi) — Analytics | Running analytics prototype | ■■■□□ **3/5** |
+| <img src="assets/omega-theta.svg" width="24"/> [OmegaTheta](https://github.com/OmegaShell/OmegaTheta) — Wallet | Selected wallet distribution | ■■□□□ **2/5** |
+| <img src="assets/omega-tau.svg" width="24"/> [OmegaTau](https://github.com/OmegaShell/OmegaTau) — Tokenization | Frontend prototype | ■■■□□ **3/5** |
+| <img src="assets/omega-phi.svg" width="24"/> [OmegaPhi](https://github.com/OmegaShell/OmegaPhi) — Finance & Billing | Financial proof of concept | ■■■□□ **3/5** |
+| <img src="assets/omega-iota.svg" width="24"/> [OmegaIota](https://github.com/OmegaShell/OmegaIota) — Identity Profile | Selected identity architecture | ■■□□□ **2/5** |
+| <img src="assets/omega-mu.svg" width="24"/> [OmegaMu](https://github.com/OmegaShell/OmegaMu) — Messenger | Selected CID source | ■■□□□ **2/5** |
+| <img src="assets/omega-delta.svg" width="24"/> [OmegaDelta](https://github.com/OmegaShell/OmegaDelta) — IPFS & Storage | Running IPFS foundation | ■■■□□ **3/5** |
+| <img src="assets/omega.svg" width="24"/> [OmegaShell](https://github.com/OmegaShell/OmegaShell) — Distribution & Unified Dashboard | Existing gateway; new dashboard prototype | ■■■□□ **3/5** |
+| <img src="assets/omega-lab.svg" width="24"/> [OmegaLab](https://github.com/OmegaShell/OmegaLab) — Independent R&D Management | Running research environment | ■■■□□ **3/5** |
+
+**Release model:** [rpcnode.ir](https://rpcnode.ir) is the R&D publication and testing domain. The product owner independently accepts and deploys commercial releases to the production environment. R&D readiness is not commercial acceptance.
+
+<!-- end omega-readiness-v1 -->
 
 ## Platform
 
@@ -58,22 +81,22 @@ Omega AI provides the intelligent interaction layer, while nine specialized prod
 
 A shared service layer designed to support user management, authentication, access control, resource metering, billing, payments and subscriptions across Omega products.
 
-*Stage: planned integration.*
+*Stage: identity and billing engines selected; connected R&D acceptance pending.*
 
-### 03 — Omega Lab
-
-An independent environment for evaluating open-source technologies, developing prototypes, testing architectures and managing software provenance.
-
-- [Omega Lab](https://github.com/OmegaShell/OmegaLab) — Research, experiments and MVPs (access required).
-- [VibeCraft](https://github.com/VibeCraft-World/VibeCraft) — Independent open-source collaborator for architecture, infrastructure and software visualization.
-
-*Stage: active research and prototyping.*
-
-### 04 — Publication & Access
+### 03 — Publication & Access
 
 [rpcnode.ir](https://rpcnode.ir) serves as the public gateway to Omega infrastructure and its product ecosystem. [Website reference repository](https://github.com/OmegaShell/rpcnode.ir).
 
 *Stage: public gateway; product integration ongoing.*
+
+## Independent R&D Management
+
+<p align="center"><a href="https://github.com/OmegaShell/OmegaLab"><img src="assets/omega-lab.svg" width="96" alt="OmegaLab"/><br/><b>Ω.L — OmegaLab</b></a><br/>Research, development and software provenance</p>
+
+- [OmegaLab](https://github.com/OmegaShell/OmegaLab) — research, experiments, MVPs and acceptance records (access required).
+- [OmegaGraph](https://github.com/OmegaShell/OmegaGraph) — architecture graph, versions 1–3 (access required).
+- [VibeCraft](https://github.com/VibeCraft-World/VibeCraft) — independent upstream architecture and observability tool.
+- [ELKjs](https://github.com/OmegaShell/elkjs) — graph layout dependency.
 
 ## Development Philosophy
 
