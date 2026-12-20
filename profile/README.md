@@ -36,7 +36,7 @@ Omega Agent is the intelligent service interface for humans and applications. Ex
 Omega AI provides the intelligent interaction layer, while nine specialized products provide underlying blockchain services and application capabilities.
 
 
-<p align="center"><a href="https://github.com/OmegaShell/Omega"><img src="assets/omega.svg" width="96" alt="Omega AI"/><br/><b>Ω — Omega AI</b></a><br/>AI Agent &amp; Multi-Blockchain MCP</p>
+<p align="center"><a href="https://github.com/OmegaShell/Omega"><img src="assets/omega-ai.svg" width="96" alt="Omega AI"/><br/><b>Ω — Omega AI</b></a><br/>AI Agent &amp; Multi-Blockchain MCP</p>
 
 <table align="center">
 <tr><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPi"><img src="assets/omega-pi.svg" width="80" alt="Ω.Π"/><br/><b>Ω.Π — Pi</b></a><br/><sub>Multi-chain RPC</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaXi"><img src="assets/omega-xi.svg" width="80" alt="Ω.Ξ"/><br/><b>Ω.Ξ — Xi</b></a><br/><sub>Explorer</sub></td><td align="center" width="33%"><a href="https://github.com/OmegaShell/OmegaPsi"><img src="assets/omega-psi.svg" width="80" alt="Ω.Ψ"/><br/><b>Ω.Ψ — Psi</b></a><br/><sub>Analytics</sub></td></tr>
